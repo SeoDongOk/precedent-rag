@@ -1,0 +1,8 @@
+google-genai==3.10.0
+mcp==2.3.0
+pgvector==0.5.1
+psycopg==3.3.10
+psycopg-binary==3.3.10
+pydantic==2.14.4
+pytest==9.2.0
+sentence-transformers==6.3.0

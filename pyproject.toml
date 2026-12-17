@@ -1,0 +1,19 @@
+[project]
+name = "precedent-rag"
+version = "0.1.0"
+description = "판례 조사 보조 — LLM 인용을 판결문 원문과 대조하고, 사건 문서는 가명처리 후에만 LLM에 보냄 (MCP 서버 포함)"
+requires-python = ">=3.13"
+license = "MIT"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["node_modules"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]  # 한국어 프롬프트·정규식 상수는 줄을 나누면 오히려 읽기 어렵다
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

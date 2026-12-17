@@ -1,0 +1,10 @@
+.venv/
+data/
+__pycache__/
+.env
+results/*.jsonl
+.pytest_cache/
+node_modules/
+# 실제 사건 문서가 커밋되지 않도록 사건 폴더는 가상 샘플만 올린다
+cases/*
+!cases/sample_mna.*

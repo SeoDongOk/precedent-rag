@@ -1,0 +1,18 @@
+# 로컬 전용 PostgreSQL + pgvector. 비밀번호는 .env의 POSTGRES_PASSWORD(quickstart.sh가 무작위로 생성).
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17  # 평가에 쓴 pgvector 버전
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_DB: precedent_rag
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?.env에 POSTGRES_PASSWORD가 필요합니다}
+    ports:
+      - "127.0.0.1:${DB_PORT:-5433}:5432"  # 이 컴퓨터에서만 접속
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d precedent_rag"]
+      interval: 2s
+      retries: 30
+volumes:
+  pgdata:

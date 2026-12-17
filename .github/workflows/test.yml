@@ -1,0 +1,17 @@
+# 린트와 단위 테스트. 테스트는 DB·Gemini API·임베딩 모델 없이 돈다(가명처리, 인용 검사, RRF, MCP 입력 검사 등).
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      # 임베딩 라이브러리(torch 포함)는 테스트에 필요 없어 뺀다
+      - run: grep -v '^sentence-transformers' requirements.txt > ci-requirements.txt && pip install -r ci-requirements.txt ruff==0.15.0
+      - run: ruff check .
+      - run: pytest -q

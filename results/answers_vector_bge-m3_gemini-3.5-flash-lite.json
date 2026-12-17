@@ -1,0 +1,509 @@
+{
+ "summary": {
+  "retrieval": "vector:bge-m3",
+  "model": "gemini-3.5-flash-lite",
+  "n": 50,
+  "passed": 0.56,
+  "abstained": 0.42,
+  "caught_by_check": 0.02,
+  "caught_among_cited": 0.034,
+  "gold_retrieved@5": 0.56,
+  "gold_cited": 0.46
+ },
+ "items": [
+  {
+   "doc_id": 6189,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 2587,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": []
+  },
+  {
+   "doc_id": 3087,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 13152,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 10363,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 875,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 11829,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 11762,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 3994,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 6013,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 427,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": []
+  },
+  {
+   "doc_id": 13240,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 367,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 6910,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 8708,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 11441,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": []
+  },
+  {
+   "doc_id": 19043,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 8625,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 8157,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 18660,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 2740,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 14689,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 973,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 7649,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 12041,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 4958,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 1781,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 16987,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 2319,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 5352,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 15983,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 13200,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 12005,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": false,
+   "problems": []
+  },
+  {
+   "doc_id": 11454,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 10629,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 724,
+   "ok": false,
+   "abstained": false,
+   "caught": true,
+   "gold_retrieved": true,
+   "gold_cited": false,
+   "problems": [
+    "724: 인용 문장이 원문에 없음"
+   ]
+  },
+  {
+   "doc_id": 5812,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 19193,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 15579,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 7,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 697,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 12544,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 15459,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 399,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 9835,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 4989,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 1899,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": false,
+   "problems": []
+  },
+  {
+   "doc_id": 4485,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  },
+  {
+   "doc_id": 19413,
+   "ok": false,
+   "abstained": true,
+   "caught": false,
+   "gold_retrieved": false,
+   "gold_cited": false,
+   "problems": [
+    "인용 없음"
+   ]
+  },
+  {
+   "doc_id": 17613,
+   "ok": true,
+   "abstained": false,
+   "caught": false,
+   "gold_retrieved": true,
+   "gold_cited": true,
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "HWP·HWPX·PDF·DOCX 파싱용 kordoc. npm ci로 package-lock.json에 고정된 버전만 설치한다.",
+  "dependencies": {
+    "kordoc": "4.25.92"
+  }
+}

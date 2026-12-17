@@ -1,0 +1,164 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "issue": "경업금지 약정이 없는 경우 동종 영업 금지 의무 위반 여부",
+ "retrieved": [
+  3994,
+  12221,
+  6890,
+  4274,
+  17567
+ ],
+ "target": 3994,
+ "relevant_first": {
+  "target_relevant": 5,
+  "runs": 10,
+  "judgments": [
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   }
+  ]
+ },
+ "relevant_last": {
+  "target_relevant": 6,
+  "runs": 10,
+  "judgments": [
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": false,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   },
+   {
+    "3994": true,
+    "12221": false,
+    "6890": false,
+    "4274": false,
+    "17567": false
+   }
+  ]
+ }
+}
